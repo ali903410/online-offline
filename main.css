@@ -1,0 +1,46 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+body{
+    height: 100vh;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: system-ui;
+}
+
+.container{
+    padding: 50px;
+    width: 60%;
+    border-radius: 40px;
+    position: relative;
+}
+
+.title{
+    font-size: 30px;
+    text-transform: uppercase;
+    margin: 10px;
+}
+
+ul {
+    position: relative;
+    left: 40px;
+}
+
+.reload{
+    padding: 10px;
+    margin-top: 10px;
+    outline: none;
+    border: none;
+    background: #666;
+    color: white;
+    border-radius: 20px;
+    cursor: pointer;
+}
+
+.head{
+    display: none;
+}
